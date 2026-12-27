@@ -9,7 +9,9 @@ Estimate the fair price of a used car in India, see how its value will fall, and
 | **Compare** | Save several estimates and compare them side by side with error bars; CSV export |
 | **Market explorer** | Filter the listings by brand, fuel, price and age; four interactive charts; CSV export |
 | **Model insights** | Model comparison, feature importance, predicted-vs-actual chart, honest accuracy numbers |
-##[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/surya323-ma/car-price-predictor?utm_source=readme&utm_medium=badge)
+
+
+## [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/surya323-ma/car-price-predictor?utm_source=readme&utm_medium=badge)
 ## Project structure
 
 ```
