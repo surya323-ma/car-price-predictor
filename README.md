@@ -9,7 +9,7 @@ Estimate the fair price of a used car in India, see how its value will fall, and
 | **Compare** | Save several estimates and compare them side by side with error bars; CSV export |
 | **Market explorer** | Filter the listings by brand, fuel, price and age; four interactive charts; CSV export |
 | **Model insights** | Model comparison, feature importance, predicted-vs-actual chart, honest accuracy numbers |
-
+##[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/surya323-ma/car-price-predictor?utm_source=readme&utm_medium=badge)
 ## Project structure
 
 ```
@@ -61,4 +61,3 @@ Render and Spaces (Docker SDK) can deploy the included `Dockerfile` directly; ex
 
 ## Limitations
 About 1,100 listings after cleaning. Rare and exotic models have wide uncertainty, and condition, accident history and city are not captured. Use the estimate as a negotiation starting point, not a formal valuation.
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/surya323-ma/car-price-predictor?utm_source=readme&utm_medium=badge)
