@@ -61,3 +61,4 @@ Render and Spaces (Docker SDK) can deploy the included `Dockerfile` directly; ex
 
 ## Limitations
 About 1,100 listings after cleaning. Rare and exotic models have wide uncertainty, and condition, accident history and city are not captured. Use the estimate as a negotiation starting point, not a formal valuation.
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/surya323-ma/car-price-predictor?utm_source=readme&utm_medium=badge)
